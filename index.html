@@ -467,6 +467,53 @@
 
         }
 
+        /* Hero layout: framed full-height photo (3/5) with text (2/5) anchored to its bottom edge */
+        .site-shell {
+            width: calc(100% - 48px);
+            max-width: none;
+        }
+
+        .hero {
+            padding: 24px 0 16px;
+        }
+
+        .hero-intro {
+            grid-template-columns: 3fr 2fr;
+            align-items: end;
+            gap: clamp(32px, 4vw, 72px);
+        }
+
+        .hero-photo-frame {
+            aspect-ratio: auto;
+            height: calc(100vh - 100px);
+            min-height: 480px;
+        }
+
+        .hero-text {
+            padding-bottom: 8px;
+        }
+
+        h1 {
+            font-size: clamp(32px, 3.2vw, 48px);
+            line-height: 1.2;
+        }
+
+        .site-footer {
+            padding: 8px 0 24px;
+        }
+
+        @media (max-width: 760px) {
+            .hero-intro {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-photo-frame {
+                width: 100%;
+                height: 70vh;
+                min-height: 0;
+            }
+        }
+
         @media (prefers-reduced-motion: reduce) {
             html {
                 scroll-behavior: auto;
@@ -521,6 +568,7 @@
                 <div class="tab-panels">
                 <section class="tab-panel" id="product-launches" role="tabpanel" aria-labelledby="tab-product-launches" hidden>
                     <ul class="link-list">
+                        <li><a href="https://www.assemblyai.com/blog/assemblyai-for-healthcare">AssemblyAI for Healthcare</a></li>
                         <li><a href="https://opengov.com/products/og-assist/">OpenGov OG Assist</a></li>
                         <li><a href="https://opengov.com/products/government-app-builder/">Government App Builder</a></li>
                         <li><a href="https://opengov.com/products/government-app-library/grants-management/">Grants
@@ -650,8 +698,8 @@
                 <span class="footer-logos">
                     <a href="https://www.figma.com/" class="logo-link" target="_blank" rel="noreferrer"><img
                             class="logo-icon" src="Footer%20Images/Figma.png" alt="Figma"></a>
-                    <a href="https://www.wisprflow.ai/" class="logo-link" target="_blank" rel="noreferrer"><img
-                            class="logo-icon" src="Footer%20Images/Wispr.png" alt="Wispr"></a>
+                    <a href="https://www.assemblyai.com/blurt" class="logo-link" target="_blank" rel="noreferrer"><img
+                            class="logo-icon" src="Footer%20Images/Blurt.png" alt="Blurt"></a>
                     <a href="https://openai.com/" class="logo-link" target="_blank" rel="noreferrer"><img
                             class="logo-icon" src="Footer%20Images/Codex.png" alt="Codex"></a>
                     <a href="https://github.com/" class="logo-link" target="_blank" rel="noreferrer"><img
